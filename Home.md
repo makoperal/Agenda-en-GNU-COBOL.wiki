@@ -4,13 +4,13 @@ Subir algo de código a Git Hub.
 Si, mi primer programa en GNU COBOL.
 (El idioma de programación de los dinosaurios, como yo)
  
-Todo esto surgió durante la **pandemia **del 2020.
+Todo esto surgió durante la **pandemia ** del 2020.
 Pero con el paso del tiempo , es un pequeño homenaje a mis padres.
 He dedicado mucho tiempo a cuidarlos y el aprender este antiguo lenguaje de 
 programación me ha ayudado sobrellevar la "pequeña" y cálida carga.
 
 Mi idea es que lo uséis para aprender, para corregir , y sobre todo, para que 
-lo mejoréis.
+lo mejoréis.Es todo vuestro.
 
 He tratado de incluir soluciones curiosas , que como veis, incluyen un archivo
 bash. 
