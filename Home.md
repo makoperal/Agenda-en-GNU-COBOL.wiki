@@ -1,6 +1,9 @@
 Hola a todos, esta es mi pequeña ilusión desde hace tiempo.
+Subir algo de código a Git Hub.
 
-Si, mi primer programa en GNU COBOL. 
+Si, mi primer programa en GNU COBOL.
+(El idioma de programación de los dinosaurios, como yo)
+ 
 Todo esto surgió durante la **pandemia **del 2020.
 Pero con el paso del tiempo , es un pequeño homenaje a mis padres.
 He dedicado mucho tiempo a cuidarlos y el aprender este antiguo lenguaje de 
